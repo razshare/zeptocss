@@ -1,7 +1,7 @@
 <style>
     @import "./zepto.css";
 
-    .zeptocss {
+    .zepto {
         padding: 1rem;
         position: fixed;
         left: 0;
@@ -15,7 +15,7 @@
     } */
 </style>
 
-<div class="zeptocss">
+<div class="zepto">
     <progress></progress>
     <hr />
     <progress value="56" max="100"></progress>

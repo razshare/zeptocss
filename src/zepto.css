@@ -1,4 +1,4 @@
-@keyframes zeptocss-spinner-rotate {
+@keyframes zepto-spinner-rotate {
     from {
         transform: rotate(0deg);
     }
@@ -7,7 +7,7 @@
     }
 }
 
-.zeptocss {
+.zepto {
     --dzi: 100;
     --font:
         system-ui, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Helvetica, Arial, Helvetica Neue, sans-serif,
@@ -260,6 +260,8 @@
         &:hover {
             color: var(--thm-bg);
             text-decoration: dotted underline var(--thm-bg) calc(var(--unit) * 0.01);
+        }
+        &[target="_blank"]:hover {
             &:after {
                 top: 0;
                 content: ">>";
@@ -271,11 +273,6 @@
                 mask-position: center;
                 background-color: var(--thm-bg);
                 transform: scale(0.5);
-            }
-        }
-        &[target="_blank"]:hover {
-            &:after {
-                mask-image: var(--ext);
             }
         }
     }
@@ -560,6 +557,7 @@
         &::-moz-range-thumb {
             appearance: none;
             background-color: var(--thm-bg);
+            border-color: var(--thm-bg);
             width: calc(var(--unit) * 1);
             height: calc(var(--unit) * 1);
             margin-top: calc((var(--unit) * -0.5) + var(--unit) * 0.1);
@@ -571,6 +569,7 @@
             appearance: none;
             -webkit-appearance: none;
             background-color: var(--thm-bg);
+            border-color: var(--thm-bg);
             width: calc(var(--unit) * 1);
             height: calc(var(--unit) * 1);
             margin-top: calc((var(--unit) * -0.5) + var(--unit) * 0.1);
@@ -714,7 +713,7 @@
         border: calc(var(--unit) * 0.1) solid rgb(from var(--thm-bg) r g b / 80%);
         border-top-color: var(--thm-bg);
         border-radius: 50%;
-        animation: zeptocss-spinner-rotate 0.8s linear infinite;
+        animation: zepto-spinner-rotate 0.8s linear infinite;
         margin-left: calc(var(--unit) * 0.1);
         margin-right: calc(var(--unit) * 0.1);
     }
