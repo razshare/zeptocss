@@ -9,5 +9,9 @@ check:
 	npm run check
 build:
 	npm run build
+
+login:
+	npm login
+
 publish:
 	npm publish
